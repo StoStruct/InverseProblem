@@ -23,4 +23,4 @@ Users can modify this code to reproduce the optimization for the steel dataset b
 
 ## 3. Repository DOI
 You can cite this repository as follows: 
-Stochastic Structures Research Group. (2025). StoStruct/PBS_Inverse_Problem_paper: PBS_Inverse_Problem_v1.0 (papers). Zenodo. https://doi.org/10.5281/zenodo.16648424
+Zaker Esteghamati, M. (2025). Script and data for explainable data-driven surrogate models to treat PBSD as an inverse engineering problem (papers). Zenodo. https://doi.org/10.5281/zenodo.16648424
